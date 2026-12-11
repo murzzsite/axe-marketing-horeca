@@ -1,0 +1,40 @@
+{
+  "siteName": "Axe Marketing",
+  "siteUrl": "https://murzzsite.github.io/axe-marketing-horeca",
+  "lang": "ru",
+  "repo": "murzzsite/axe-marketing-horeca",
+  "ref": "TVWQHAJEEZ",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог о маркетинге ресторанов и доставок",
+  "blogDescription": "Разбираем, как ресторанам, кофейням и доставкам еды выбирать маркетолога и каналы продвижения.",
+  "homeTitle": "Статьи для владельцев заведений",
+  "author": {
+    "name": "Axe Marketing",
+    "jobTitle": "",
+    "type": "Organization"
+  },
+  "ctaTitle": "Разберём ваше заведение",
+  "ctaText": "Приходите на бесплатную экскурсию в наш отдел маркетинга: посмотрим на ваши каналы и подскажем, с чего начать.",
+  "ctaButton": "Записаться на экскурсию",
+  "ctaUrl": "/#form",
+  "disclaimer": "",
+  "telegramNotify": false,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/presentation.html"
+  ],
+  "indexNowKey": "32c335411dc92daf9e341b514d425d5c",
+  "previewSecret": "013680ed4bf04874",
+  "theme": {
+    "accent": "var(--accent)",
+    "accent-soft": "color-mix(in srgb, var(--accent) 9%, #ffffff)",
+    "bg": "var(--bg)",
+    "surface": "var(--surface)",
+    "ink": "var(--ink)",
+    "text": "var(--ink)",
+    "soft": "var(--ink-soft)",
+    "line": "var(--border)"
+  }
+}
